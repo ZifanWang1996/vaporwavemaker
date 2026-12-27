@@ -168,11 +168,11 @@ export default function CoverEditor({ chooseLabel }: { chooseLabel: string }) {
 
   async function example(){try{const r=await fetch('/images/earthrise.jpg');if(!r.ok)throw Error();await readPhoto(new File([await r.blob()],'Earthrise.jpg',{type:'image/jpeg'}));}catch{setStatus('Example unavailable. Choose a local photo.')}}
   function importRecipe(code:string){try{if(!code.startsWith('recipe:v1:'))throw Error();const r=JSON.parse(atob(code.trim().slice(10)));if(r.renderMode!=='mosaic'||r.fontSize!==14||r.contrast!==115||r.overlayColor?.toLowerCase()!=='#ff3cac'||r.overlayOpacity!==34||r.pfx?.chromatic?.offset!==5||r.pfx?.scanLines?.intensity!==24||r.pfx?.bloom?.intensity!==30||r.pfx?.vignette?.intensity!==38)throw Error();setRecipe({...palettes[palette],tint:'#ff3cac',mosaic:14,vignette:38,strength:34,shift:5,lines:24,glow:30,saturation:100});setStatus('Vaporwave recipe applied.');}catch{setStatus('Use the ASCII Magic Vaporwave recipe code.')}}
-  return <section className="editor panel" aria-label="Cover maker" data-capability="cover" data-operation="cover">
+  return <section className="editor panel" aria-label="Cover maker" data-capability="cover" data-operation="cover" data-state={busy ? "working" : download ? "success" : "idle"}>
     <div className="editor-source">
       <div className="station-label">Source photo</div>
       <div className="drop-zone" data-over={over} onDragOver={event => { event.preventDefault(); setOver(true); }} onDragLeave={event => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOver(false); }} onDrop={event => { event.preventDefault(); setOver(false); const file = event.dataTransfer.files[0]; if (file) void readPhoto(file); }}>
-        <button type="button" className={`button pick ${source ? "" : "primary"}`} onClick={() => { const input = photoInput.current; if (input) { input.value = ""; input.click(); } }}>{source ? "Choose another photo" : chooseLabel}</button>
+        <button type="button" data-shipsite-cta="choose-photo" className={`button pick ${source ? "" : "primary"}`} onClick={() => { const input = photoInput.current; if (input) { input.value = ""; input.click(); } }}>{source ? "Choose another photo" : chooseLabel}</button>
         <input className="photo-input" ref={photoInput} id="photo" data-tool-input="photo" name="photo" aria-label="Choose a photo" type="file" accept="image/*" onChange={event => { const file = event.currentTarget.files?.[0]; if (file) void readPhoto(file); }} />
         <p>{source ? source.file.name : "Or drop a photo here. It stays on your device."}</p>
       </div>
@@ -195,7 +195,7 @@ export default function CoverEditor({ chooseLabel }: { chooseLabel: string }) {
       {source && <button className="text-action" type="button" aria-pressed={view === 'preview' && thumbnail} onClick={() => { setThumbnail(view === 'original' || !thumbnail); setView('preview'); }}>Thumbnail proof</button>}
       {view === "original" && <small id="crop-help">Drag the square or use arrow keys to frame your photo.</small>}
       <div className="export-bar"><button className={`button ${source ? "primary" : ""}`} type="button" data-tool-primary data-operation="cover" disabled={!source || loading || !ready || busy} onClick={exportCover}>{busy ? "Encoding PNG…" : exportLabel}</button><span>Watermark-free</span></div>
-      <div data-tool-result>{download && <a ref={downloadLink} href={download.url} download={download.name}>Download edited PNG</a>}</div>
+      <div data-tool-result>{download && <a ref={downloadLink} data-shipsite-export="png" href={download.url} download={download.name}>Download edited PNG</a>}</div>
       <p className="editor-status" role="status">{status}</p>
     </div>
     <div className="editor-settings" hidden={!image}>
