@@ -1,0 +1,13 @@
+{
+  "available": [
+    "/images/diner.jpg",
+    "/images/pavement.jpg",
+    "/images/ridge.jpg",
+    "/images/stage.jpg",
+    "/images/vision-manifest.json",
+    "/images/entities/saved-layouts.svg",
+    "/images/entities/photos-per-batch-zip.svg",
+    "/images/entities/batch-images-per-month.svg"
+  ],
+  "missing": []
+}

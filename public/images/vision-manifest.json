@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27T15:00:25.388Z",
+  "assets": {
+    "/images/diner.jpg": {
+      "path": "/images/diner.jpg",
+      "width": 866,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#191716",
+        "#676559",
+        "#575752",
+        "#114273",
+        "#0e4174"
+      ],
+      "contentDescription": "A brightly lit diner window displays menu boards and food signage beneath a large Freshly Baked Buns sign, with a vehicle parked beside it.",
+      "subjectTags": [
+        "diner",
+        "window",
+        "menu",
+        "signage",
+        "night",
+        "restaurant"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-27T15:00:25.388Z",
+      "sourceEtag": "9bed662f2c2934ad012f4dcbe24524c7"
+    },
+    "/images/pavement.jpg": {
+      "path": "/images/pavement.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#0e1c28",
+        "#11202e",
+        "#1a2937",
+        "#101d29",
+        "#283847"
+      ],
+      "contentDescription": "A wet city street at night reflects red and white lights between tall buildings; streetlamps line the road.",
+      "subjectTags": [
+        "wet-pavement",
+        "night",
+        "city-street",
+        "reflections",
+        "streetlights"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-27T15:00:25.388Z",
+      "sourceEtag": "6a240574cbefc2d983de84acee3e6684"
+    },
+    "/images/ridge.jpg": {
+      "path": "/images/ridge.jpg",
+      "width": 1880,
+      "height": 1175,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#010101",
+        "#e4f9f9",
+        "#d7f2f6",
+        "#c9eaf4",
+        "#7a9aa8"
+      ],
+      "contentDescription": "Layered mountain ridges recede into a pale sky, with a dark foreground ridge in silhouette.",
+      "subjectTags": [
+        "mountains",
+        "ridge",
+        "silhouette",
+        "landscape",
+        "haze"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-27T15:00:25.388Z",
+      "sourceEtag": "4e4a1b0a42aa0841586b6e89c2f2b4ea"
+    },
+    "/images/stage.jpg": {
+      "path": "/images/stage.jpg",
+      "width": 1880,
+      "height": 1250,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#010109",
+        "#0c1435",
+        "#2d396a",
+        "#050a24",
+        "#3c4a7a"
+      ],
+      "contentDescription": "A guitarist performs on a dim stage under beams of blue and yellow light, with a microphone stand and keyboard player nearby.",
+      "subjectTags": [
+        "guitarist",
+        "concert",
+        "stage",
+        "spotlights",
+        "music"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 89,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-27T15:00:25.388Z",
+      "sourceEtag": "e84324dd5b75a579a53e633704fe10d4"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-11-27T15:00:25.388Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Vaporwavemaker Account",
+  "description": "Find out how your account connects to Series and how to reuse a cover layout across a release.",
+  "h1": "Your account",
+  "heroText": "Your account connects your Series subscription to batch exports.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "reuse",
+      "title": "Reuse a cover layout",
+      "body": "For a set of singles, carry the same square crop, colors and lettering from an existing layout to new photos. Give each cover its own title."
+    },
+    {
+      "id": "next-step",
+      "title": "Back to your covers",
+      "body": "Return to the [cover editor](/) when your source photos are ready. If you're deciding whether to subscribe, [compare the plans](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/account/",
+    "name": "Vaporwavemaker Account"
+  }
+}

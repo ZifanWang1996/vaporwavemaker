@@ -1,0 +1,868 @@
+{
+  "title": "Vaporwavemaker — Turn a Photo into Vaporwave Cover Art",
+  "description": "Turn your photo into a square vaporwave cover. Crop the scene, choose a look, place your title and save a watermark-free PNG on your device.",
+  "brandName": "Vaporwavemaker",
+  "domain": "vaporwavemaker.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Vaporwavemaker — Free Vaporwave Cover Art Maker",
+      "description": "Make free vaporwave cover art from your own photo with Vaporwavemaker. Keep the subject in frame and see how the lettering fits before saving.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Cover maker",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "83a2d991a5425e2dbbcdadc0da634c14e9d5cf636c1213eaff267fe87c8a3b78",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:af09e75991213a9514b847b873b13d7fa0e0eb7629b2c55ca7c9bcaad30138e4",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-27"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Vaporwavemaker Privacy",
+      "description": "See what stays in your browser and what the site checks when you export a cover series.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "71578c483dcbe425a699fcae481f25eb2d5cc1ccc4d697652659378327c3420d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:4e40b418e7fb7fa74affcc0e7096960d4bdc35ec87dd085ac012b02785b02563",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-27"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Vaporwavemaker Pricing for Single Covers and Series",
+      "description": "Make and download a single cover for free without an account. Monthly and yearly Series plans are coming soon.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "1fc6881d25ae1f2a2592862b710c1ea28ec66c0d048a4be2254202d7977c4202",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:c90bb6968b46261799649dfa62204877567d7aeb84183f1ec092b8a47d6acbb8",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-05"
+    },
+    {
+      "path": "/login/",
+      "contentKey": "login",
+      "title": "Vaporwavemaker Sign In",
+      "description": "Sign in with Google to access your account, or make an individual cover without signing in.",
+      "index": false,
+      "canonical": "/login/",
+      "navLabel": "Sign in",
+      "role": "landing_variant",
+      "routeArchetype": "auth",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/login/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "db5ff3dbddc7f75afcd2c9276639a2ca7809f01772fd2ee3819a8ee9c03653d2",
+      "requiredStates": [
+        "signed_out",
+        "provider_loading",
+        "authentication_error"
+      ],
+      "requiredActions": [
+        "start_sign_in",
+        "complete_or_cancel_provider",
+        "consume_callback_once",
+        "verify_session",
+        "logout"
+      ],
+      "copyContractRef": "copy:b6a9825c7ee3c3b9c881f9056f004d31b4bc592a34109bae2d61cf6b181d608f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-27"
+    },
+    {
+      "path": "/account/",
+      "contentKey": "account",
+      "title": "Vaporwavemaker Account",
+      "description": "Find out how your account connects to Series and how to reuse a cover layout across a release.",
+      "index": false,
+      "canonical": "/account/",
+      "navLabel": "Account",
+      "role": "feature",
+      "routeArchetype": "account",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/account/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "2e7d7b1e37059deaaaee51833f665e03e79523c2c9e5e885084e97796fa58f0d",
+      "requiredStates": [
+        "unauthenticated_redirect",
+        "loading",
+        "ready",
+        "error",
+        "session_expired"
+      ],
+      "requiredActions": [
+        "load_session_identity",
+        "navigate_account_sections",
+        "logout"
+      ],
+      "copyContractRef": "copy:9dee85d0378ba54e90d4bf34dda27f98502388ce876fcea3f4e1b116b26c8443",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-27"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Vaporwavemaker Contact Support",
+      "description": "Use the support form for cover export problems, feature requests, billing questions or privacy requests.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "2c4915475476eda5849c673eea7c7dcc1777300aca285ee5ce7eed0b27d456ed",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:d5e58111f39a6c8affe5a2d774ba2d52aae9363615473788c67b50c3ca1c0fe8",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-11-27"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Cover maker",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#a9dfd1",
+    "surface": "#f5faf7",
+    "text": "#112f2b",
+    "accent": "#87324d",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [],
+    "typeScale": 1.25,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 66,
+    "maxWidth": 1248,
+    "colors": {
+      "background": "#a9dfd1",
+      "surface": "#f5faf7",
+      "text": "#112f2b",
+      "accent": "#87324d",
+      "secondary": "#536f67",
+      "gradient": {
+        "angle": 195,
+        "from": "#a5cac1",
+        "to": "#9faba9"
+      },
+      "font": "'DM Sans', sans-serif",
+      "headingFont": "'Barlow Condensed', sans-serif"
+    },
+    "variantDefaults": {
+      "tool": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.8,
+        "group": 1,
+        "section": 1.3
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Your gig photo becomes the cover",
+      "lede": "Frame the musician, place your lettering and save a square cover from your own photo."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "capability": "cover"
+        },
+        {
+          "type": "prose",
+          "source": "example"
+        },
+        {
+          "type": "tool",
+          "variant": "仅在作者请求复用时展开",
+          "capability": "series"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "capability": "cover"
+          },
+          {
+            "type": "media",
+            "source": "example"
+          },
+          {
+            "type": "steps",
+            "source": "workflow"
+          },
+          {
+            "type": "prose",
+            "source": "output"
+          },
+          {
+            "type": "media",
+            "source": "source-photo"
+          },
+          {
+            "type": "prose",
+            "source": "small-cover"
+          },
+          {
+            "type": "prose",
+            "source": "release-check"
+          },
+          {
+            "type": "tool",
+            "source": "series",
+            "capability": "series"
+          },
+          {
+            "type": "prose",
+            "source": "privacy"
+          },
+          {
+            "type": "prose",
+            "source": "site"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "photos"
+          },
+          {
+            "type": "prose",
+            "source": "account-check"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison"
+          },
+          {
+            "type": "actions",
+            "source": "checkout"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/login/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions"
+          },
+          {
+            "type": "tool",
+            "source": "free-use",
+            "capability": "cover"
+          },
+          {
+            "type": "prose",
+            "source": "sign-in-help"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/account/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "statusStrip"
+          },
+          {
+            "type": "actions",
+            "source": "reuse"
+          },
+          {
+            "type": "prose",
+            "source": "next-step"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "联系表单及提交状态"
+          },
+          {
+            "type": "prose",
+            "source": "message-details"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "cover",
+      "title": "Cover maker",
+      "jtbd": "Crop a local photo to a movable square frame, apply an adjustable vaporwave palette and CRT effects, position title and artist text, compare the original and preview, and export a matching watermark-free 1080 × 1080 PNG.",
+      "inputs": [
+        {
+          "id": "photo",
+          "kind": "file",
+          "label": "Choose a photo",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "4000 × 3000 phone JPEG, 5.1 MB"
+          }
+        },
+        {
+          "id": "title",
+          "kind": "text",
+          "label": "Title"
+        },
+        {
+          "id": "artist",
+          "kind": "text",
+          "label": "Artist"
+        },
+        {
+          "id": "view",
+          "kind": "select",
+          "label": "View",
+          "options": [
+            {
+              "value": "preview",
+              "label": "Cover preview"
+            },
+            {
+              "value": "original",
+              "label": "Original and crop frame"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "Export 1080 × 1080 PNG",
+        "description": "按同一坐标重绘可移动方框、两层文字与效果，编码为无水印 PNG；空编码返回错误，保留画面。"
+      },
+      "acceptance": [
+        {
+          "id": "lettered-cover",
+          "given": {
+            "title": "After the Set",
+            "artist": "June Lane"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "photo",
+              "fixture": "image-png"
+            },
+            {
+              "do": "select",
+              "target": "#view",
+              "value": "original"
+            },
+            {
+              "do": "click",
+              "target": "[data-crop-frame]"
+            },
+            {
+              "do": "press",
+              "key": "ArrowRight"
+            },
+            {
+              "do": "select",
+              "target": "#view",
+              "value": "preview"
+            },
+            {
+              "do": "expect-canvas-change"
+            },
+            {
+              "do": "download",
+              "target": "Export 1080 × 1080 PNG",
+              "minBytes": 1000,
+              "type": "png"
+            }
+          ],
+          "files": {
+            "photo": {
+              "name": "proof.png",
+              "mimeType": "image/png",
+              "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII="
+            }
+          }
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "图片、标题、署名和文件名不离开浏览器。"
+    },
+    {
+      "id": "series",
+      "title": "Cover series",
+      "jtbd": "Save up to five crop, color and lettering layouts and apply a saved layout to up to five local photos with new titles to export a cover ZIP after the server verifies the subscription and monthly allowance.",
+      "inputs": [
+        {
+          "id": "layout-name",
+          "kind": "text",
+          "label": "Layout name",
+          "required": true
+        },
+        {
+          "id": "photos",
+          "kind": "file",
+          "label": "Series photos",
+          "required": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "One to five local 12 MP JPEGs, 3–6 MB each"
+          }
+        },
+        {
+          "id": "new-title",
+          "kind": "text",
+          "label": "Cover title"
+        }
+      ],
+      "output": {
+        "label": "Verify and export ZIP",
+        "description": "读取真实账户权益；原子预留本次张数，取得单次短时清单，本机编码逐张方图并打包。失败释放，重复请求不重复扣数。"
+      },
+      "acceptance": [
+        {
+          "id": "one-release",
+          "given": {
+            "layout-name": "Curtain",
+            "new-title": "Late Set"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "Save layout"
+            },
+            {
+              "do": "click",
+              "target": "Apply layout"
+            },
+            {
+              "do": "download",
+              "target": "Verify and export ZIP",
+              "minBytes": 1000,
+              "type": "zip"
+            }
+          ],
+          "files": {
+            "photos": {
+              "name": "set.png",
+              "mimeType": "image/png",
+              "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII="
+            }
+          },
+          "setup": [
+            {
+              "toolId": "cover",
+              "acceptanceId": "lettered-cover"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "只校验订阅、数量与请求标识；版式不含图片、文件名和作品文字。成功测试使用支付测试模式的有效订阅，至少一张剩余额度。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Crop a local photo to a movable square frame, apply an adjustable vaporwave palette and CRT effects, position title and artist text, compare the original and preview, and export a matching watermark-free 1080 × 1080 PNG.",
+      "Save up to five crop, color and lettering layouts and apply a saved layout to up to five local photos with new titles to export a cover ZIP after the server verifies the subscription and monthly allowance."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": true
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "7175063bb20997d23c32bb04ad4c289839d663626d3f9e6dfc36161c8ef8db0d",
+  "assetPlan": [
+    {
+      "path": "/images/stage.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "Guitarist performing on stage",
+      "source": "https://images.pexels.com/photos/8186275/pexels-photo-8186275.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/unrecognizable-guitarist-playing-on-stage-near-microphone-and-dj-8186275/",
+      "license": "pexels-license",
+      "attribution": "Brett Sayles via Pexels",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/pavement.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "Street lights reflected on wet pavement",
+      "source": "https://images.pexels.com/photos/11290329/pexels-photo-11290329.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/night-city-street-after-rain-11290329/",
+      "license": "pexels-license",
+      "attribution": "Mahmoud Nawawy via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "source-photo",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/ridge.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "Mountain ridge in silhouette",
+      "source": "https://images.pexels.com/photos/87499/pexels-photo-87499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/silhouette-of-mountains-during-daytime-87499/",
+      "license": "pexels-license",
+      "attribution": "David McEachan via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "small-cover",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/diner.jpg",
+      "subject": "",
+      "purpose": "",
+      "alt": "Lit diner window at night",
+      "source": "https://images.pexels.com/photos/8505115/pexels-photo-8505115.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/red-car-parked-in-front-of-store-8505115/",
+      "license": "pexels-license",
+      "attribution": "David Guerrero via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "series",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": ""
+    },
+    {
+      "path": "/images/entities/saved-layouts.svg",
+      "subject": "Saved layouts",
+      "purpose": "",
+      "alt": "Saved layouts",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "saved-layouts",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/photos-per-batch-zip.svg",
+      "subject": "Photos per batch ZIP",
+      "purpose": "",
+      "alt": "Photos per batch ZIP",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "photos-per-batch-zip",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/batch-images-per-month.svg",
+      "subject": "Batch images per month",
+      "purpose": "",
+      "alt": "Batch images per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "batch-images-per-month",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#a9dfd1;--surface:#f5faf7;--text:#112f2b;--accent:#87324d;--secondary:#536f67;--small:15px;--body:17px;--subtitle:24px;--title:clamp(36px,4vw,48px);--display:clamp(42px,6vw,86px)}*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--text);font:var(--body)/1.5 'DM Sans',sans-serif}h1,h2,h3{font-family:'Barlow Condensed',sans-serif;line-height:1;text-wrap:balance}h1{font-size:var(--display)}h2{font-size:var(--title)}h3{font-size:var(--subtitle)}small,figcaption{font-size:var(--small)}p{max-width:66ch;text-wrap:pretty}select,input[type=range],progress{appearance:none}select{border:2px solid var(--secondary);padding:10px 40px 10px 12px;background:var(--surface);color:var(--text)}.select-wrap{position:relative}.select-wrap:after{content:'';position:absolute;right:16px;top:40%;width:8px;height:8px;border:solid var(--text);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}input[type=range]{height:6px;background:var(--secondary);accent-color:var(--accent)}input[type=range]::-webkit-slider-thumb{appearance:none;width:24px;height:24px;border-radius:50%;background:var(--accent)}progress{height:10px;background:#d8efe7;border:0}progress::-webkit-progress-bar{background:#d8efe7}progress::-webkit-progress-value{background:var(--accent)}progress::-moz-progress-bar{background:var(--accent)}:focus-visible{outline:3px solid var(--text);outline-offset:3px}button:active,.drop:active{transform:translateY(2px)}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "cover",
+      "series"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/stage.jpg",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Covers",
+      "links": [
+        {
+          "label": "Cover maker",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Account",
+      "links": [
+        {
+          "label": "Account",
+          "href": "/account/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Vaporwavemaker",
+  "publicSalesAllowed": true,
+  "attribution": false
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Vaporwavemaker",
+  "short_name": "Vaporwavemaker",
+  "description": "Turn your photo into a square vaporwave cover. Crop the scene, choose a look, place your title and save a watermark-free PNG on your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#a9dfd1",
+  "theme_color": "#a9dfd1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

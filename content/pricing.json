@@ -1,0 +1,151 @@
+{
+  "title": "Vaporwavemaker Pricing for Single Covers and Series",
+  "description": "Make and download a single cover for free without an account. Monthly and yearly Series plans are coming soon.",
+  "h1": "Vaporwavemaker pricing",
+  "heroText": "Make and download a single cover for free without an account. Monthly and yearly Series plans are coming soon and are not available to buy yet.",
+  "ctas": [
+    {
+      "label": "Make a free cover",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Start monthly Series",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "series",
+      "provider": "waffo"
+    },
+    {
+      "label": "Start yearly Series",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "series-year",
+      "provider": "waffo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose your plan",
+      "body": "",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Make a single cover with adjustable colors, scanlines and title and artist text."
+        },
+        {
+          "title": "Series",
+          "body": "$4 for an eligible first month; then $6/month."
+        },
+        {
+          "title": "Series",
+          "body": "$60 for the first year and at yearly renewal; equivalent to $5/month."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare plan features",
+      "body": "",
+      "table": {
+        "caption": "Cover tools and export options",
+        "columns": [
+          "Feature",
+          "Free",
+          "Series (monthly or yearly)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Saved layouts",
+              "Not included",
+              "5"
+            ],
+            "recordKey": "saved-layouts",
+            "observedAt": "2026-11-27T12:47:15.502Z"
+          },
+          {
+            "cells": [
+              "Photos per batch ZIP",
+              "Not included",
+              "Up to 5"
+            ],
+            "recordKey": "photos-per-batch-zip",
+            "observedAt": "2026-11-27T12:47:15.502Z"
+          },
+          {
+            "cells": [
+              "Batch images per month",
+              "Not included",
+              "20"
+            ],
+            "recordKey": "batch-images-per-month",
+            "observedAt": "2026-11-27T12:47:15.502Z"
+          }
+        ],
+        "lastCheckedAt": "2026-11-27T12:47:15.502Z"
+      }
+    },
+    {
+      "id": "checkout",
+      "title": "Payment",
+      "body": "Checkout and subscription billing are handled by Waffo."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When does my subscription renew?",
+      "answer": "It renews on the billing schedule you choose: monthly or yearly."
+    },
+    {
+      "question": "How do I cancel my subscription?",
+      "answer": "Use [Manage or cancel subscription](/api/pay/portal) to stop renewal or view receipts."
+    },
+    {
+      "question": "How do I ask for a refund?",
+      "answer": "Send the charge date and receipt reference through the contact form so the owner can review the payment."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "url": "https://site.example/pricing/",
+        "name": "Vaporwavemaker Pricing for Single Covers and Series"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When does my subscription renew?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It renews on the billing schedule you choose: monthly or yearly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel my subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use Manage or cancel subscription to stop renewal or view receipts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I ask for a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send the charge date and receipt reference through the contact form so the owner can review the payment."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

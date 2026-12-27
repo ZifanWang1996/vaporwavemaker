@@ -1,0 +1,43 @@
+{
+  "title": "Vaporwavemaker Contact Support",
+  "description": "Use the support form for cover export problems, feature requests, billing questions or privacy requests.",
+  "h1": "Contact support",
+  "heroText": "Write to the owner through the form below. Include a reply address.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "message-details",
+      "title": "What to include",
+      "body": "",
+      "items": [
+        {
+          "title": "Cover or export problem",
+          "body": "Tell us your browser, the type of photo file you used, what you expected, and what looked different in the result."
+        },
+        {
+          "title": "Feature request",
+          "body": "Describe the cover you're making and the step you couldn't finish."
+        },
+        {
+          "title": "Billing or sign-in",
+          "body": "Include the account email and, for a charge, its date. Leave out passwords and card numbers."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Say what information you want help with. See [photo and account privacy](/privacy/) for what stays in your browser."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "What we can't change",
+      "body": "For a cover already posted to a streaming service, contact that service to replace or remove it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "url": "https://site.example/contact/",
+    "name": "Vaporwavemaker Contact Support"
+  }
+}

@@ -1,0 +1,91 @@
+name = "shipsite-site-prj-c3ff9a47-cd8-vaporwavemaker"
+main = "worker.mjs"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+# An address the site does not have gets the built 404.html with status 404,
+# not an empty body (Mashup Maker's blank 404, 2026-11-24).
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-c3ff9a47-cd8-vaporwavemaker.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[[ratelimits]]
+name = "CONTACT_LIMIT"
+namespace_id = "32683001"
+simple = { limit = 5, period = 60 }
+
+[env.preview]
+name = "shipsite-site-prj-c3ff9a47-cd8-vaporwavemaker-preview"
+workers_dev = true
+
+[env.preview.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.preview.observability]
+enabled = true
+
+[env.preview.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.preview.vars]
+WAFFO_TEST_STORE_ID = "STO_48wMXHmQykuD2ji2TkVsOr"
+WAFFO_TEST_SERIES_PRODUCT = "PROD_5Sh2jajyuSEF9dJYLKHuwq"
+WAFFO_TEST_ANNUAL_PRODUCT = "PROD_7Lg2JRIYLv7sOMkEZn1AHU"
+NEXT_PUBLIC_SITE_URL = "https://prj-c3ff9a47-cd8-vaporwavemaker.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "preview"
+
+[[env.preview.ratelimits]]
+name = "CONTACT_LIMIT"
+namespace_id = "32683002"
+simple = { limit = 5, period = 60 }
+
+[env.production]
+name = "shipsite-site-prj-c3ff9a47-cd8-vaporwavemaker"
+workers_dev = true
+
+[env.production.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.production.observability]
+enabled = true
+
+[env.production.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.production.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-c3ff9a47-cd8-vaporwavemaker.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+
+[[env.production.ratelimits]]
+name = "CONTACT_LIMIT"
+namespace_id = "32683003"
+simple = { limit = 5, period = 60 }
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "vaporwavemaker-preview"
+database_id = "5456fdd9-154d-4e6b-b07f-b9b5ba3c292e"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "vaporwavemaker-production"
+database_id = "5cac763b-b3ce-482e-be73-79373a8730b0"

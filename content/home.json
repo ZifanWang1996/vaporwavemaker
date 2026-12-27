@@ -1,0 +1,243 @@
+{
+  "title": "Vaporwavemaker — Free Vaporwave Cover Art Maker",
+  "description": "Make free vaporwave cover art from your own photo with Vaporwavemaker. Keep the subject in frame and see how the lettering fits before saving.",
+  "h1": "Vaporwavemaker: Make Vaporwave Cover Art",
+  "heroText": "Make a cover for your next single or mix with Vaporwavemaker. Start with your own photo and finish the artwork in one place. Make and save one cover at a time for free, with no sign-in.",
+  "ctas": [
+    {
+      "label": "Choose a photo",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "example",
+      "title": "Frame a gig photo",
+      "body": "Try this with a wide stage shot: a guitarist stands at the left, with an empty curtain behind the microphone. The middle of the original photo is not necessarily the middle of your cover.",
+      "steps": [
+        {
+          "title": "Find the anchor",
+          "body": "Move the square crop toward the guitarist until the face and the hand on the fretboard are both inside it. Those two details tell the story even if the rest of the band is outside the frame."
+        },
+        {
+          "title": "Decide what to lose",
+          "body": "If the frame cuts through a bright microphone stand, try leaving the stand out entirely. A white sliver at the edge can pull the eye away from the musician, especially against a black curtain."
+        },
+        {
+          "title": "Use the curtain",
+          "body": "Try title placement over the quiet part of the curtain to the right of the performer. A dark patch beside the musician lets you keep the club atmosphere without making letters cross the strings or the spotlight."
+        }
+      ]
+    },
+    {
+      "id": "workflow",
+      "title": "Build the look",
+      "body": "Start with one clear visual decision: should this feel like a neon night shot or a faded still from an old television? Use that choice to judge what each edit adds.",
+      "steps": [
+        {
+          "title": "Set the palette",
+          "body": "Try the color presets on the same shot before settling on a palette. In a street photo, for instance, see whether the sign or the pavement picks up the stronger color. Adjust the palette to send attention where you want it."
+        },
+        {
+          "title": "Add screen texture",
+          "body": "CRT effects borrow the look of old tube screens. Scanlines are the fine horizontal bands in that look. On a close portrait, use the texture to give the background character without letting it become the first thing you notice."
+        },
+        {
+          "title": "Compare with the source",
+          "body": "In the photo preview, compare the original and edited versions. Look at a specific feature, such as the eyes in a portrait or the lettering on a shop sign. If it disappears in the edited version, dial back the effect before judging the whole picture."
+        },
+        {
+          "title": "Set the credits",
+          "body": "Enter the title and artist as separate text and position both on the cover. Give unusual punctuation and accented letters a close look before you save, particularly when the artist name contains characters you rarely type."
+        }
+      ]
+    },
+    {
+      "id": "output",
+      "title": "Check the saved file",
+      "body": "PNG export gives you a 1080 × 1080 image with no watermark. The file matches the edited preview, including the crop, effects and lettering.",
+      "steps": [
+        {
+          "title": "Wait for the file",
+          "body": "Your browser prepares the picture before it can hand it over for saving. [Browser image-saving documentation](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) explains how an edited picture becomes a file the browser can hold."
+        },
+        {
+          "title": "Find the actual download",
+          "body": "Open the saved picture outside the editor. If you cannot find it, look in your browser’s downloads first: [browser download documentation](https://developer.mozilla.org/en-US/docs/Web/API/HTMLAnchorElement/download) notes that asking for a download does not tell the page whether one occurred."
+        },
+        {
+          "title": "Check the destination",
+          "body": "Compare the image resolution with the current requirements of the service where you plan to publish. If it asks for a larger master or a different file type, prepare that separately rather than assuming it will accept this file."
+        }
+      ]
+    },
+    {
+      "id": "source-photo",
+      "title": "Choose a useful photo",
+      "body": "The most useful source shot is the one that gives you room to compose. Judge the photo by what stays understandable after the edges are gone, not by how good the full camera frame looks.",
+      "items": [
+        {
+          "title": "Portrait",
+          "body": "Look for a face that sits away from the top edge. Hair, hats and raised hands need more room than an ordinary headshot suggests. Start with the looser frame if you have two takes."
+        },
+        {
+          "title": "Street at night",
+          "body": "Try a shot with a sign reflecting on wet pavement. The reflection gives the color somewhere to travel. A blown-out sign with no visible detail gives you much less to work with."
+        },
+        {
+          "title": "Still life",
+          "body": "A cassette on a plain desk gives you a recognizable outline and a background that can take on a strong tint. Check what is already printed on the cassette before using it as a backdrop for new words."
+        },
+        {
+          "title": "Landscape",
+          "body": "A mountain ridge or a row of palms can carry the image as a silhouette. If your best shot relies on landmarks at opposite ends of a panorama, pick which landmark should survive instead of trying to fit them all."
+        },
+        {
+          "title": "An original, not a screenshot",
+          "body": "Start from the camera photo if you have it. A screenshot of a photo may include borders, app icons or captions that become part of the picture if they sit inside the frame."
+        }
+      ]
+    },
+    {
+      "id": "small-cover",
+      "title": "Read it at thumbnail size",
+      "body": "A cover can look balanced in the editor and become hard to read in a playlist. Check the picture and the words at roughly the size people will see them while scrolling.",
+      "steps": [
+        {
+          "title": "Notice the first thing you see",
+          "body": "Glance away, then glance back. If the brightest patch grabs your eye before the name of the release, ask whether that patch is doing useful work. Sometimes a bright area belongs to the main subject; sometimes it is just a reflection in a window."
+        },
+        {
+          "title": "Read it without guessing",
+          "body": "Ask someone unfamiliar with the release to read the words back to you from a small view. If they can identify the artist but guess at the title, check the title against the colors immediately around its letters. A clean gap in the picture can help more than another visual effect."
+        },
+        {
+          "title": "Look at similar releases",
+          "body": "Place the thumbnail beside the art for a previous single or playlist. If the two could be mistaken for each other, change the subject or dominant color rather than relying on the small lettering to tell them apart."
+        }
+      ]
+    },
+    {
+      "id": "release-check",
+      "title": "Prepare your release copy",
+      "body": "Check what the artwork reveals before you attach it to a listing or send it out for approval.",
+      "items": [
+        {
+          "title": "Look beyond the subject",
+          "body": "Scan the background for an address, a name badge or a handwritten phone number. If you would not want that detail on a public release, choose a different shot or leave the detail outside the picture."
+        },
+        {
+          "title": "Use a photo you can publish",
+          "body": "If someone else took the shot, check that you have permission for the release you plan to make. Changing the colors of a photo does not give you permission to publish it."
+        },
+        {
+          "title": "Keep a clear handoff",
+          "body": "Name the copy you send to a collaborator so it is easy to match to the right release. Keep the original photo separately in case you need to prepare different art for a later edition."
+        }
+      ]
+    },
+    {
+      "id": "series",
+      "title": "Keep a series consistent",
+      "body": "If you publish recurring mixes, keep the lettering in a familiar place while changing the photograph for each installment. See [plans for recurring releases](/pricing/) if you want to reuse a saved layout and export a set together.",
+      "items": [
+        {
+          "title": "Change the subject, keep the rhythm",
+          "body": "For a set of numbered mixes, give each cover a different focal point. A petrol station, a bus shelter and a diner window can all belong to the same overnight series without looking like alternate copies of one image."
+        },
+        {
+          "title": "Plan for longer names",
+          "body": "Use your longest planned installment title when you decide where the lettering belongs. A spot that comfortably holds a one-word title may leave little room for the next edition’s subtitle or guest credit."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Work with private photos",
+      "body": "Vaporwavemaker processes your photo and lettering on your device, without uploading them. Read [how photo and account privacy work](/privacy/) for the distinction between editing a picture and visiting or signing in to the site."
+    },
+    {
+      "id": "site",
+      "title": "Who runs the site",
+      "body": "Vaporwavemaker is an independent site run by its owner. If the cover looks wrong, use the [support form](/contact/) and describe what you were making, what you expected, and what came out differently."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What makes a photo look vaporwave?",
+      "answer": "The style often pairs synthetic colors with familiar scenes or objects. An ordinary shopping arcade, payphone or plastic chair can take on the mood of an old screen image. You do not need a scene full of retro props: one recognizable object is enough to give the color a subject."
+    },
+    {
+      "question": "Does this change the music on my release?",
+      "answer": "No. This is a photo editor for the artwork that accompanies a track, album or playlist. It does not open or change the audio."
+    },
+    {
+      "question": "Can I make a wraparound cover for a physical release?",
+      "answer": "No. This makes front-cover artwork. For a cassette insert or a record sleeve, lay out the spine, back and fold areas separately using the printer’s template."
+    },
+    {
+      "question": "Can I use a photo of a drawing I made?",
+      "answer": "Yes. If you photograph a drawing on paper, hold the camera parallel to the page so drawn rectangles do not turn into trapezoids. Light the paper evenly and check for a shadow from your phone before you start editing."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Vaporwavemaker",
+        "applicationCategory": "MultimediaApplication",
+        "url": "https://site.example/",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD",
+          "description": "Single-cover editing and export"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Vaporwavemaker"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What makes a photo look vaporwave?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The style often pairs synthetic colors with familiar scenes or objects. An ordinary shopping arcade, payphone or plastic chair can take on the mood of an old screen image. You do not need a scene full of retro props: one recognizable object is enough to give the color a subject."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this change the music on my release?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. This is a photo editor for the artwork that accompanies a track, album or playlist. It does not open or change the audio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make a wraparound cover for a physical release?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. This makes front-cover artwork. For a cassette insert or a record sleeve, lay out the spine, back and fold areas separately using the printer’s template."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a photo of a drawing I made?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. If you photograph a drawing on paper, hold the camera parallel to the page so drawn rectangles do not turn into trapezoids. Light the paper evenly and check for a shadow from your phone before you start editing."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
