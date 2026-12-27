@@ -3,14 +3,7 @@
   "description": "Sign in with Google to access your account, or make an individual cover without signing in.",
   "h1": "Sign in",
   "heroText": "Use Google to access your Vaporwavemaker account.",
-  "ctas": [
-    {
-      "label": "Continue with Google",
-      "href": "/account/",
-      "primary": true,
-      "action": "google_login"
-    }
-  ],
+  "ctas": [],
   "sections": [
     {
       "id": "free-use",

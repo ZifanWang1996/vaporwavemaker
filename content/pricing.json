@@ -8,22 +8,6 @@
       "label": "Make a free cover",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Start monthly Series",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "series",
-      "provider": "waffo"
-    },
-    {
-      "label": "Start yearly Series",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "series-year",
-      "provider": "waffo"
     }
   ],
   "sections": [
@@ -102,7 +86,7 @@
     },
     {
       "question": "How do I cancel my subscription?",
-      "answer": "Use [Manage or cancel subscription](/api/pay/portal) to stop renewal or view receipts."
+      "answer": "Use Manage or cancel subscription to stop renewal or view receipts."
     },
     {
       "question": "How do I ask for a refund?",

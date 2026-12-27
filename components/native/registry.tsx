@@ -4,8 +4,6 @@ import type { PageContent } from "../../lib/content";
 import HomePage from "./HomePage";
 import PrivacyPage from "./PrivacyPage";
 import PricingPage from "./PricingPage";
-import LoginPage from "./LoginPage";
-import AccountPage from "./AccountPage";
 import ContactPage from "./ContactPage";
 
 // The native authoring agent's route mount point — the one platform file that
@@ -40,7 +38,5 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/privacy/": PrivacyPage,
   "/pricing/": PricingPage,
-  "/login/": LoginPage,
-  "/account/": AccountPage,
   "/contact/": ContactPage,
 };

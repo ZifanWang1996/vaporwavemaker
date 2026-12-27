@@ -102,72 +102,6 @@
       "lastModified": "2026-12-05"
     },
     {
-      "path": "/login/",
-      "contentKey": "login",
-      "title": "Vaporwavemaker Sign In",
-      "description": "Sign in with Google to access your account, or make an individual cover without signing in.",
-      "index": false,
-      "canonical": "/login/",
-      "navLabel": "Sign in",
-      "role": "landing_variant",
-      "routeArchetype": "auth",
-      "indexPolicy": "noindex",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/login/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "db5ff3dbddc7f75afcd2c9276639a2ca7809f01772fd2ee3819a8ee9c03653d2",
-      "requiredStates": [
-        "signed_out",
-        "provider_loading",
-        "authentication_error"
-      ],
-      "requiredActions": [
-        "start_sign_in",
-        "complete_or_cancel_provider",
-        "consume_callback_once",
-        "verify_session",
-        "logout"
-      ],
-      "copyContractRef": "copy:b6a9825c7ee3c3b9c881f9056f004d31b4bc592a34109bae2d61cf6b181d608f",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-11-27"
-    },
-    {
-      "path": "/account/",
-      "contentKey": "account",
-      "title": "Vaporwavemaker Account",
-      "description": "Find out how your account connects to Series and how to reuse a cover layout across a release.",
-      "index": false,
-      "canonical": "/account/",
-      "navLabel": "Account",
-      "role": "feature",
-      "routeArchetype": "account",
-      "indexPolicy": "noindex",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/account/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "2e7d7b1e37059deaaaee51833f665e03e79523c2c9e5e885084e97796fa58f0d",
-      "requiredStates": [
-        "unauthenticated_redirect",
-        "loading",
-        "ready",
-        "error",
-        "session_expired"
-      ],
-      "requiredActions": [
-        "load_session_identity",
-        "navigate_account_sections",
-        "logout"
-      ],
-      "copyContractRef": "copy:9dee85d0378ba54e90d4bf34dda27f98502388ce876fcea3f4e1b116b26c8443",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-11-27"
-    },
-    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Vaporwavemaker Contact Support",
@@ -400,61 +334,6 @@
         ]
       }
     },
-    "/login/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "actions"
-          },
-          {
-            "type": "tool",
-            "source": "free-use",
-            "capability": "cover"
-          },
-          {
-            "type": "prose",
-            "source": "sign-in-help"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/account/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "statusStrip"
-          },
-          {
-            "type": "actions",
-            "source": "reuse"
-          },
-          {
-            "type": "prose",
-            "source": "next-step"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
     "/contact/": {
       "root": {
         "type": "shell",
@@ -669,7 +548,7 @@
       "Save up to five crop, color and lettering layouts and apply a saved layout to up to five local photos with new titles to export a cover ZIP after the server verifies the subscription and monthly allowance."
     ],
     "requiresAuth": true,
-    "requiresBilling": true
+    "requiresBilling": false
   },
   "runtimePrivacy": {
     "analytics": "aggregate",
@@ -840,15 +719,6 @@
       ]
     },
     {
-      "title": "Account",
-      "links": [
-        {
-          "label": "Account",
-          "href": "/account/"
-        }
-      ]
-    },
-    {
       "title": "Support",
       "links": [
         {
@@ -863,6 +733,14 @@
     }
   ],
   "footerNote": "Vaporwavemaker",
-  "publicSalesAllowed": true,
-  "attribution": false
+  "publicSalesAllowed": false,
+  "attribution": false,
+  "freeFirstLaunch": {
+    "reason": "owner_chose",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "live_payment_keys"
+    ]
+  }
 }
