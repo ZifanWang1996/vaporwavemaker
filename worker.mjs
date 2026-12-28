@@ -1,3 +1,4 @@
+import { aggregateEvents } from './backend/aggregate-events.mjs';
 import { checkout, paymentStatus, portal, webhook } from "./backend/waffo.mjs";
 import { json } from "./backend/plan.mjs";
 import { unavailable } from "./backend/payment-response.mjs";
@@ -122,6 +123,7 @@ export default {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     if (new URL(request.url).pathname === "/api/_site/contact") return handleContact(request, env);
+    if (new URL(request.url).pathname === '/api/_site/events') return aggregateEvents(request, env);
     if (new URL(request.url).pathname === "/api/pay/plan" && request.method === "GET") return getPlan(request,env);
     const url = new URL(request.url);
     if (url.pathname === "/api/pay/status" && request.method === "GET") return paymentStatus(request, env);
