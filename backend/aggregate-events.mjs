@@ -27,8 +27,11 @@ export async function aggregateEvents(request, env) {
   if (e.name === 'page_view' && input.entrance === true) props.entrance = true;
   if (typeof input.site_version_id === 'string' && /^ver_[A-Za-z0-9_.-]{1,124}$/.test(input.site_version_id)) props.site_version_id = input.site_version_id;
   try {
-    const id = 'evt_' + crypto.randomUUID().replaceAll('-', '').slice(-16);
-    const insert = () => env.DB.prepare("INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,'')")
+    // Replays carry the original event key. Legacy senders without it remain independent.
+    const key = h.get('Idempotency-Key') ?? crypto.randomUUID();
+    if (!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(key)) return reply(400);
+    const id = 'evt_' + key.replaceAll('-', '');
+    const insert = () => env.DB.prepare("INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,'') ON CONFLICT(id) DO NOTHING")
       .bind(id, e.name, e.path, JSON.stringify(props), new Date().toISOString()).run();
     try {
       await insert();

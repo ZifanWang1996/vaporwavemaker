@@ -20,7 +20,9 @@ export function countCover(name: EventName) {
     if (version && /^ver_[A-Za-z0-9_.-]{1,124}$/.test(version)) props.site_version_id = version;
     void fetch("/api/_site/events", {
       method: "POST", mode: "same-origin", credentials: "omit", referrerPolicy: "origin",
-      redirect: "error", keepalive: true, headers: { "Content-Type": "application/json" },
+      redirect: "error", keepalive: true,
+      // One event row key per dispatch, never reused across actions or kept on device.
+      headers: { "Content-Type": "application/json", "Idempotency-Key": crypto.randomUUID() },
       body: JSON.stringify({ name, path, props }),
     }).catch(() => {});
   } catch { /* Counters must never prevent a local export. */ }
