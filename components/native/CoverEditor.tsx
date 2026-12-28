@@ -195,7 +195,10 @@ export default function CoverEditor({ chooseLabel }: { chooseLabel: string }) {
       {source && <button className="text-action" type="button" aria-pressed={view === 'preview' && thumbnail} onClick={() => { setThumbnail(view === 'original' || !thumbnail); setView('preview'); }}>Thumbnail proof</button>}
       {view === "original" && <small id="crop-help">Drag the square or use arrow keys to frame your photo.</small>}
       <div className="export-bar"><button className={`button ${source ? "primary" : ""}`} type="button" data-tool-primary data-operation="cover" disabled={!source || loading || !ready || busy} onClick={exportCover}>{busy ? "Encoding PNG…" : exportLabel}</button><span>Watermark-free</span></div>
-      <div data-tool-result>{download && <a ref={downloadLink} href={download.url} download={download.name}>Download edited PNG</a>}</div>
+      <div data-tool-result>{download && <>
+        <a ref={downloadLink} href={download.url} download={download.name}>Download edited PNG</a>
+        <p>How did your cover turn out? <a href="/contact/">Share a review (optional)</a></p>
+      </>}</div>
       <p className="editor-status" role="status">{status}</p>
     </div>
     <div className="editor-settings" hidden={!image}>

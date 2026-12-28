@@ -7,6 +7,20 @@ export default function PricingPage(props: NativeRouteProps) {
   const free = content.ctas.find(cta => cta.href === "/" && (!cta.action || cta.action === "link"));
   return <Shell {...props}>
     <Intro content={content} label="Single covers & series" />
+    <section className="ss-grid" aria-labelledby="series-example">
+      <div className="ss-stack">
+        <h2 id="series-example">One layout for every release</h2>
+        <p><strong>Series · Coming soon.</strong> Save your palette and lettering positions once, then swap the photo and title for each new single without lining up the type again.</p>
+        <p>We made these covers individually in the free editor. To recreate them, use the photos and titles shown, enter <strong>Late Signal</strong> as the artist and choose <strong>Neon rose</strong>. Keep the centered crop and default lettering positions.</p>
+      </div>
+      {[
+        { photo: "stage", title: "Soundcheck", subject: "a guitarist on stage", credit: "Brett Sayles", source: "https://www.pexels.com/photo/unrecognizable-guitarist-playing-on-stage-near-microphone-and-dj-8186275/" },
+        { photo: "pavement", title: "Last Train", subject: "street lights reflected on wet pavement", credit: "Mahmoud Nawawy", source: "https://www.pexels.com/photo/night-city-street-after-rain-11290329/" },
+      ].map(({photo, title, subject, credit, source}) => <figure key={photo} className="ss-stack">
+        <img src={`/images/${photo}-cover.webp`} width={640} height={640} alt={`${title} by Late Signal, with white lettering over ${subject}`} />
+        <figcaption><strong>{title}</strong> · <a href={`/images/${photo}.jpg`} download>Download photo</a><br />Photo: <a href={source}>{credit} via Pexels</a></figcaption>
+      </figure>)}
+    </section>
     {content.sections.map(section => {
       if (section.id === "plans") {
         const [single] = section.items ?? [];
