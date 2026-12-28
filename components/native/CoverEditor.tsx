@@ -1,5 +1,6 @@
 "use client";
 
+import { countCover } from "./CoverCounter";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { KeyboardEvent, PointerEvent } from "react";
 import { SIZE, artistStart, center, clamp, cropFor, drawCover, palettes, titleStart } from "./cover-render";
@@ -117,6 +118,7 @@ export default function CoverEditor({ chooseLabel }: { chooseLabel: string }) {
     const version = revision.current;
     setBusy(true);
     encoding.current = true;
+    countCover("task_start");
     setStatus("Encoding PNG…");
     try {
       const output = await capabilityRunners.cover({photo: source.file, title, artist, view}, {
@@ -127,10 +129,14 @@ export default function CoverEditor({ chooseLabel }: { chooseLabel: string }) {
         URL.revokeObjectURL(output.file.url);
         return;
       }
+      countCover("task_complete");
       setDownload(output.file);
       setStatus('PNG ready.');
     } catch {
-      if (version === revision.current) setStatus("The PNG couldn’t be saved. Your cover is still here; try exporting again.");
+      if (version === revision.current) {
+        countCover("task_error");
+        setStatus("The PNG couldn’t be saved. Your cover is still here; try exporting again.");
+      }
     } finally {
       encoding.current = false;
       setBusy(false);
@@ -196,7 +202,7 @@ export default function CoverEditor({ chooseLabel }: { chooseLabel: string }) {
       {view === "original" && <small id="crop-help">Drag the square or use arrow keys to frame your photo.</small>}
       <div className="export-bar"><button className={`button ${source ? "primary" : ""}`} type="button" data-tool-primary data-operation="cover" disabled={!source || loading || !ready || busy} onClick={exportCover}>{busy ? "Encoding PNG…" : exportLabel}</button><span>Watermark-free</span></div>
       <div data-tool-result>{download && <>
-        <a ref={downloadLink} href={download.url} download={download.name}>Download edited PNG</a>
+        <a ref={downloadLink} onClick={() => countCover("export")} href={download.url} download={download.name}>Download edited PNG</a>
         <p>How did your cover turn out? <a href="/contact/">Share a review (optional)</a></p>
       </>}</div>
       <p className="editor-status" role="status">{status}</p>

@@ -1,3 +1,4 @@
+import { CoverPageCounter } from "./CoverCounter";
 import {SiteHeader,SiteFooter} from '../site/SiteChrome';
 import type { ReactNode } from "react";
 import type { PageContent, PageSection } from "../../lib/content";
@@ -10,6 +11,7 @@ export function Prose({ text }: { text: string }) {
 
 export function Shell({ route, config, children }: Pick<NativeRouteProps, "route" | "config"> & { children: ReactNode }) {
   return <>
+    <CoverPageCounter />
     <a className="skip" href="#main">Skip to content</a>
     <SiteHeader route={route} config={config}/>
     <main className="wrap" id="main" tabIndex={-1}>{children}</main>

@@ -27,8 +27,19 @@ export async function aggregateEvents(request, env) {
   if (e.name === 'page_view' && input.entrance === true) props.entrance = true;
   if (typeof input.site_version_id === 'string' && /^ver_[A-Za-z0-9_.-]{1,124}$/.test(input.site_version_id)) props.site_version_id = input.site_version_id;
   try {
-    await env.DB.prepare("INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,'')")
-      .bind(crypto.randomUUID(), e.name, e.path, JSON.stringify(props), new Date().toISOString()).run();
+    const id = 'evt_' + crypto.randomUUID().replaceAll('-', '').slice(-16);
+    const insert = () => env.DB.prepare("INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,'')")
+      .bind(id, e.name, e.path, JSON.stringify(props), new Date().toISOString()).run();
+    try {
+      await insert();
+    } catch (error) {
+      // Fresh local Workers can start before migrations have run. Never retry other failures.
+      if (!/no such table: shipsite_events\b/i.test(error.message)) throw error;
+      await env.DB.prepare(`CREATE TABLE IF NOT EXISTS shipsite_events (
+        id TEXT PRIMARY KEY, name TEXT, path TEXT, props TEXT, occurred_at TEXT, sid TEXT
+      )`).run();
+      await insert();
+    }
     return reply(204);
   } catch { return reply(503); }
 }
