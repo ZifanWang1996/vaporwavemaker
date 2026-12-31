@@ -11,7 +11,7 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 - 2026-12-27 · 原定跟进及后续一律撤销音频事项，只沿原登记恢复工作副本，复用原调研，免费照片封面本地验收通过再发布，不重复检查、加费或改支付。 — owner's words: "更正上一条误写的音频测试要求：请彻底撤销这条音频需求和对应跟进，保持原有照片封面工具定位。免费验收为免登录上传自有照片、制作封面、真实导出 1080×1080 PNG。" (from dijiang:turn_3fcdae8023d3423b9c59)
 
 ## Never do
-_(none yet)_
+- 2026-12-28 · Require owner_review on each candidate, including first launch; isolated preview and local QA only until explicit approval for that version. — why: Owner forbids automatic merge, production deploy or retries. (from run_03a68fa0-1e6)
 
 ## Product decisions
 - 2026-12-05 · Maker chose build: Start with a provenance regression: capture the actual contract JSON, source, and revision read by the failing validator, diff against pricing.md and follow gen — why: The approved pricing.md already specifies $0.85 per active paid account, separately $10/month fixed overhead, $27 total at 20 accounts before fees. QA received exactly the fixed-budget figure as per-account cost; that discrepancy is a relea (from run_76fb552a-814-infra-qa)
