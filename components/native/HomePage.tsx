@@ -17,6 +17,7 @@ export default function HomePage({ content, ...props }: NativeRouteProps) {
       const photo = photos[section.id];
       return <Section key={section.id} section={section}>
         {photo && <figure className="guide-photo"><Image src={photo.path} alt={photo.alt} width={680} height={380} unoptimized /><figcaption>Photo: <a href={photo.url}>{photo.credit} via Pexels</a>{section.id === "example" && <> · <a href={photo.path} download="stage.jpg">Download the example photo</a></>}</figcaption></figure>}
+        {section.id === "small-cover" && <p><a href="#photo">Return to the cover editor</a> and choose Thumbnail proof after loading a photo. You can switch back to full size without exporting another file.</p>}
         {section.id === "series" && <Series />}
       </Section>;
     })}</div>

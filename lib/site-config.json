@@ -42,7 +42,7 @@
       "copyContractRef": "copy:af09e75991213a9514b847b873b13d7fa0e0eb7629b2c55ca7c9bcaad30138e4",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-27"
+      "lastModified": "2026-12-30"
     },
     {
       "path": "/privacy/",
@@ -742,5 +742,9 @@
       "google_sign_in",
       "live_payment_keys"
     ]
-  }
+  },
+  "analyticsTags": {
+    "ga4": "G-MRYDDF9CZ0"
+  },
+  "googleSiteVerification": "yAKX3a9-AJI4NzwjQCJj9V8bPyinwaLuGgYF3_6nGXw"
 }

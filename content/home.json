@@ -101,8 +101,8 @@
     },
     {
       "id": "small-cover",
-      "title": "Read it at thumbnail size",
-      "body": "A cover can look balanced in the editor and become hard to read in a playlist. Check the picture and the words at roughly the size people will see them while scrolling.",
+      "title": "Will the title still be readable as a thumbnail?",
+      "body": "View the saved 1080 × 1080 PNG at 10% zoom. At about 108 pixels across, can you still read the title without leaning in? If two words run together, shorten the line or move it onto a quieter part of the photo. Compare both versions at the same zoom.",
       "steps": [
         {
           "title": "Notice the first thing you see",
